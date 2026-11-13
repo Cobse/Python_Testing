@@ -9,4 +9,13 @@
     "program": "$ZED_FILE",
     "request": "launch",
   },
+  {
+    "adapter": "Debugpy",
+    "label": "run 'E:\\Github\\Python_Testing\\checksum.py'",
+    "request": "launch",
+    "python": "$ZED_CUSTOM_PYTHON_ACTIVE_ZED_TOOLCHAIN",
+    "args": [],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "program": "\"$ZED_FILE\""
+  },
 ]
